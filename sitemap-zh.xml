@@ -229,4 +229,22 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://md.aixuno.com/zh/use-cases.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://md.aixuno.com/zh/use-cases.html"/>
   </url>
+  <url>
+    <loc>https://md.aixuno.com/zh/guides/wenxin-to-word.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://md.aixuno.com/zh/guides/wenxin-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://md.aixuno.com/zh/guides/wenxin-to-word.html"/>
+  </url>
+  <url>
+    <loc>https://md.aixuno.com/zh/guides/ai-to-markdown.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://md.aixuno.com/zh/guides/ai-to-markdown.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://md.aixuno.com/zh/guides/ai-to-markdown.html"/>
+  </url>
+  <url>
+    <loc>https://md.aixuno.com/zh/guides/meeting-notes-to-word.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://md.aixuno.com/zh/guides/meeting-notes-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://md.aixuno.com/zh/guides/meeting-notes-to-word.html"/>
+  </url>
 </urlset>
