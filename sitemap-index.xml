@@ -8,4 +8,36 @@
     <loc>https://aixuno.com/sitemap-zh.xml</loc>
     <lastmod>2026-11-10</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>https://image.aixuno.com/sitemap.xml</loc>
+    <lastmod>2026-11-25</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://pdf.aixuno.com/sitemap.xml</loc>
+    <lastmod>2026-11-25</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://compress.aixuno.com/sitemap.xml</loc>
+    <lastmod>2026-11-25</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://scan.aixuno.com/sitemap.xml</loc>
+    <lastmod>2026-11-25</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://bg.aixuno.com/sitemap.xml</loc>
+    <lastmod>2026-11-25</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://restore.aixuno.com/sitemap.xml</loc>
+    <lastmod>2026-11-25</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://watermark.aixuno.com/sitemap.xml</loc>
+    <lastmod>2026-11-25</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://idphoto.aixuno.com/sitemap.xml</loc>
+    <lastmod>2026-11-25</lastmod>
+  </sitemap>
 </sitemapindex>
