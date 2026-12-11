@@ -1,5 +1,5 @@
 const LOCALE_KEY = 'ai-convert-locale';
-const SUPPORTED_LOCALES = ['zh', 'en', 'es', 'de', 'ja', 'fr'];
+const SUPPORTED_LOCALES = ['zh', 'en', 'es', 'de', 'ja', 'fr', 'ko'];
 
 export function getPreferredLocale() {
   try {

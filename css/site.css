@@ -311,3 +311,19 @@ button, a, input, textarea, select { -webkit-tap-highlight-color: transparent; }
 .site-net__mark--teal { background: linear-gradient(135deg, #14b8a6, #0f766e); }
 .site-network a.is-current .site-net__mark { box-shadow: 0 0 0 2px rgba(255, 255, 255, .3); }
 @media (max-width: 760px) { .site-net__brand { display: none; } }
+
+/* 한국어 타이포그래피: 한국어 시스템 폰트 + 어절 단위 줄바꿈(keep-all) */
+html[lang="ko"] body {
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Nanum Gothic", Inter, system-ui, sans-serif;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  line-height: 1.7;
+}
+html[lang="ko"] h1, html[lang="ko"] h2, html[lang="ko"] h3 {
+  word-break: keep-all;
+  line-height: 1.45;
+}
+html[lang="ko"] .tool-hero__lead, html[lang="ko"] .info-card p, html[lang="ko"] .faq summary {
+  line-height: 1.75;
+  word-break: keep-all;
+}
