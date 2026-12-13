@@ -10,7 +10,7 @@ const SITES = [
   { id: "pdf", href: "https://pdf.aixuno.com/", mark: "PDF", tone: "rose" },
   { id: "cutout", href: "https://bg.aixuno.com/", mark: "BG", tone: "violet" },
   { id: "scan", href: "https://scan.aixuno.com/", mark: "DOC", tone: "blue" },
-  { id: "idphoto", href: "https://idphoto.aixuno.com/", mark: "ID", tone: "emerald" },
+  { id: "idphoto", href: "https://aixuno.com/", mark: "ID", tone: "emerald" },
   { id: "restore", href: "https://restore.aixuno.com/", mark: "FIX", tone: "indigo" },
   { id: "watermark", href: "https://watermark.aixuno.com/", mark: "WM", tone: "cyan" },
   { id: "devtools", href: "https://devtools.aixuno.com/", mark: "DT", tone: "teal" },

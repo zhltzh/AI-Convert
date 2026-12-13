@@ -80,7 +80,7 @@ Aixuno Markdown Converter (aixuno.com) is a free browser-based toolset that turn
 - PDF 工具：https://pdf.aixuno.com/
 - AI 抠图：https://bg.aixuno.com/
 - 文档扫描：https://scan.aixuno.com/
-- 证件照制作：https://idphoto.aixuno.com/
+- 证件照制作：https://aixuno.com/
 - 老照片修复：https://restore.aixuno.com/
 - 视频去水印：https://watermark.aixuno.com/
 - 效率工具箱（42 种本地小工具）：https://devtools.aixuno.com/
