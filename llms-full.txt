@@ -1,84 +1,84 @@
 # Aixuno — complete content reference
 
-> Full text of every public page on https://aixuno.com, generated for language models.
-> The condensed index is at https://aixuno.com/llms.txt.
+> Full text of every public page on https://md.aixuno.com, generated for language models.
+> The condensed index is at https://md.aixuno.com/llms.txt.
 > Generated 2026-11-04. 67 pages.
 
 ## Contents
 
-- [Markdown Converter — Word, PDF, HTML, Free & Local](https://aixuno.com/)
-- [Markdown 转换工具｜转 Word、PDF、HTML，本地免费](https://aixuno.com/zh/)
-- [Excel to Markdown Table — XLSX, CSV, DOCX, PDF](https://aixuno.com/tools/excel-to-markdown.html)
-- [Markdown to HTML Converter — Clean Semantic HTML](https://aixuno.com/tools/markdown-to-html.html)
-- [Markdown to PDF Converter — Free, No Upload](https://aixuno.com/tools/markdown-to-pdf.html)
-- [Markdown to Word — Convert MD to DOCX Free](https://aixuno.com/tools/markdown-to-word.html)
-- [Excel / CSV 转 Markdown 表格｜本地转换](https://aixuno.com/zh/tools/excel-to-markdown.html)
-- [Markdown 表格转 Excel｜一键导出 xlsx](https://aixuno.com/zh/tools/markdown-table-to-excel.html)
-- [Markdown 转 PDF｜免费在线，不上传文件](https://aixuno.com/zh/tools/markdown-to-pdf.html)
-- [Markdown 转 Word｜免费生成 docx，本地处理](https://aixuno.com/zh/tools/markdown-to-word.html)
-- [Markdown 转公众号排版｜三种主题一键复制](https://aixuno.com/zh/tools/wechat-format.html)
-- [Markdown Konverter — Word, PDF, HTML, kostenlos](https://aixuno.com/de/)
-- [Excel zu Markdown umwandeln — kostenlos, ohne Upload](https://aixuno.com/de/tools/excel-to-markdown.html)
-- [Markdown zu HTML umwandeln — sauberes HTML, kostenlos](https://aixuno.com/de/tools/markdown-to-html.html)
-- [Markdown zu PDF umwandeln — kostenlos, ohne Upload](https://aixuno.com/de/tools/markdown-to-pdf.html)
-- [Markdown zu Word umwandeln — DOCX kostenlos erstellen](https://aixuno.com/de/tools/markdown-to-word.html)
-- [Conversor Markdown — Word, PDF, HTML, gratis](https://aixuno.com/es/)
-- [Convertir Excel a Markdown — gratis, sin subir archivos](https://aixuno.com/es/tools/excel-to-markdown.html)
-- [Convertir Markdown a HTML — gratis, sin subir archivos](https://aixuno.com/es/tools/markdown-to-html.html)
-- [Convertir Markdown a PDF — gratis, sin subir archivos](https://aixuno.com/es/tools/markdown-to-pdf.html)
-- [Convertir Markdown a Word — gratis, sin subir archivos](https://aixuno.com/es/tools/markdown-to-word.html)
-- [Convertisseur Markdown — Word, PDF, HTML, gratuit](https://aixuno.com/fr/)
-- [Convertir Excel en Markdown — gratuit, sans envoi](https://aixuno.com/fr/tools/excel-to-markdown.html)
-- [Convertir Markdown en HTML — gratuit, sans envoi](https://aixuno.com/fr/tools/markdown-to-html.html)
-- [Convertir Markdown en PDF — gratuit, sans envoi](https://aixuno.com/fr/tools/markdown-to-pdf.html)
-- [Convertir Markdown en Word — gratuit, sans envoi](https://aixuno.com/fr/tools/markdown-to-word.html)
-- [Markdown 変換ツール｜Word・PDF・HTML へ無料変換](https://aixuno.com/ja/)
-- [Excel を Markdown に変換｜無料・アップロード不要](https://aixuno.com/ja/tools/excel-to-markdown.html)
-- [Markdown を HTML に変換｜無料・アップロード不要](https://aixuno.com/ja/tools/markdown-to-html.html)
-- [Markdown を PDF に変換｜無料・アップロード不要](https://aixuno.com/ja/tools/markdown-to-pdf.html)
-- [Markdown を Word に変換｜無料・アップロード不要](https://aixuno.com/ja/tools/markdown-to-word.html)
-- [Convert an AI Response to PDF | Free Browser Tool | Aixuno](https://aixuno.com/guides/ai-response-to-pdf.html)
-- [How to Export ChatGPT Answers to Word | Aixuno](https://aixuno.com/guides/chatgpt-to-word.html)
-- [Copy an AI Answer to Word Without Losing Formatting | Aixuno](https://aixuno.com/guides/copy-ai-answer-to-word.html)
-- [How to Convert DeepSeek Answers to Word | Aixuno](https://aixuno.com/guides/deepseek-to-word.html)
-- [How to Convert Excel or CSV to a Markdown Table | Aixuno](https://aixuno.com/guides/excel-to-markdown-guide.html)
-- [How to Export an AI Answer: Word, PDF, or Markdown | Aixuno](https://aixuno.com/guides/how-to-export-ai-answer.html)
-- [AI Content and Markdown Conversion Guides | Aixuno](https://aixuno.com/guides/)
-- [How to Convert a Markdown Table to Excel | Aixuno](https://aixuno.com/guides/markdown-table-to-excel.html)
-- [How to Convert Markdown to Clean HTML | Aixuno](https://aixuno.com/guides/markdown-to-html-guide.html)
-- [AI 内容怎么排版到公众号？Markdown 转公众号教程｜Markdown 万能转换器](https://aixuno.com/zh/guides/ai-content-to-wechat.html)
-- [AI回答转PDF：免费在线转换方法 | Aixuno](https://aixuno.com/zh/guides/ai-response-to-pdf.html)
-- [ChatGPT回答怎么导出Word？免费教程｜Aixuno](https://aixuno.com/zh/guides/chatgpt-to-word.html)
-- [复制AI回答到Word格式不乱 | Aixuno](https://aixuno.com/zh/guides/copy-ai-answer-to-word.html)
-- [DeepSeek怎么转Word？免费导出教程｜Aixuno](https://aixuno.com/zh/guides/deepseek-to-word.html)
-- [Excel 表格怎么转 Markdown？CSV 转 MD 表格完整教程 | Aixuno](https://aixuno.com/zh/guides/excel-to-markdown-guide.html)
-- [如何保存AI回答为Word、PDF或Markdown？｜Aixuno](https://aixuno.com/zh/guides/how-to-export-ai-answer.html)
-- [AI内容与Markdown转换教程 | Aixuno](https://aixuno.com/zh/guides/)
-- [Markdown表格转Excel的方法与注意事项 | Aixuno](https://aixuno.com/zh/guides/markdown-table-to-excel.html)
-- [Markdown转HTML完整方法 | Aixuno](https://aixuno.com/zh/guides/markdown-to-html-guide.html)
-- [MD 文件怎么转 Word？Markdown 文件转换教程｜Markdown 万能转换器](https://aixuno.com/zh/guides/md-file-to-word.html)
-- [Help and Quick Reference — Every Aixuno Tool](https://aixuno.com/help.html)
-- [帮助与速查｜各工具输入、输出与故障排查](https://aixuno.com/zh/help.html)
-- [About Aixuno — Local-First Document Conversion](https://aixuno.com/about.html)
-- [baidu_verify_codeva-vi7uthga3h.html](https://aixuno.com/baidu_verify_codeva-vi7uthga3h.html)
-- [Aixuno Changelog — New Tools and Fixes](https://aixuno.com/changelog.html)
-- [Contact Aixuno — Feedback and Bug Reports](https://aixuno.com/contact.html)
-- [Disclaimer — Aixuno Conversion Limits](https://aixuno.com/disclaimer.html)
-- [Privacy — Your Files Stay in Your Browser](https://aixuno.com/privacy.html)
-- [Terms of Service — Aixuno](https://aixuno.com/terms.html)
-- [关于 Aixuno｜本地优先的文档转换工具](https://aixuno.com/zh/about.html)
-- [Aixuno 更新日志｜新工具与修复记录](https://aixuno.com/zh/changelog.html)
-- [联系 Aixuno｜反馈与问题报告](https://aixuno.com/zh/contact.html)
-- [免责声明｜转换结果的边界与责任](https://aixuno.com/zh/disclaimer.html)
-- [Markdown 转 HTML｜免费生成干净网页代码，本地处理](https://aixuno.com/zh/tools/markdown-to-html.html)
-- [隐私说明｜内容只在你的浏览器处理](https://aixuno.com/zh/privacy.html)
-- [服务条款｜使用范围与责任说明](https://aixuno.com/zh/terms.html)
+- [Markdown Converter — Word, PDF, HTML, Free & Local](https://md.aixuno.com/)
+- [Markdown 转换工具｜转 Word、PDF、HTML，本地免费](https://md.aixuno.com/zh/)
+- [Excel to Markdown Table — XLSX, CSV, DOCX, PDF](https://md.aixuno.com/tools/excel-to-markdown.html)
+- [Markdown to HTML Converter — Clean Semantic HTML](https://md.aixuno.com/tools/markdown-to-html.html)
+- [Markdown to PDF Converter — Free, No Upload](https://md.aixuno.com/tools/markdown-to-pdf.html)
+- [Markdown to Word — Convert MD to DOCX Free](https://md.aixuno.com/tools/markdown-to-word.html)
+- [Excel / CSV 转 Markdown 表格｜本地转换](https://md.aixuno.com/zh/tools/excel-to-markdown.html)
+- [Markdown 表格转 Excel｜一键导出 xlsx](https://md.aixuno.com/zh/tools/markdown-table-to-excel.html)
+- [Markdown 转 PDF｜免费在线，不上传文件](https://md.aixuno.com/zh/tools/markdown-to-pdf.html)
+- [Markdown 转 Word｜免费生成 docx，本地处理](https://md.aixuno.com/zh/tools/markdown-to-word.html)
+- [Markdown 转公众号排版｜三种主题一键复制](https://md.aixuno.com/zh/tools/wechat-format.html)
+- [Markdown Konverter — Word, PDF, HTML, kostenlos](https://md.aixuno.com/de/)
+- [Excel zu Markdown umwandeln — kostenlos, ohne Upload](https://md.aixuno.com/de/tools/excel-to-markdown.html)
+- [Markdown zu HTML umwandeln — sauberes HTML, kostenlos](https://md.aixuno.com/de/tools/markdown-to-html.html)
+- [Markdown zu PDF umwandeln — kostenlos, ohne Upload](https://md.aixuno.com/de/tools/markdown-to-pdf.html)
+- [Markdown zu Word umwandeln — DOCX kostenlos erstellen](https://md.aixuno.com/de/tools/markdown-to-word.html)
+- [Conversor Markdown — Word, PDF, HTML, gratis](https://md.aixuno.com/es/)
+- [Convertir Excel a Markdown — gratis, sin subir archivos](https://md.aixuno.com/es/tools/excel-to-markdown.html)
+- [Convertir Markdown a HTML — gratis, sin subir archivos](https://md.aixuno.com/es/tools/markdown-to-html.html)
+- [Convertir Markdown a PDF — gratis, sin subir archivos](https://md.aixuno.com/es/tools/markdown-to-pdf.html)
+- [Convertir Markdown a Word — gratis, sin subir archivos](https://md.aixuno.com/es/tools/markdown-to-word.html)
+- [Convertisseur Markdown — Word, PDF, HTML, gratuit](https://md.aixuno.com/fr/)
+- [Convertir Excel en Markdown — gratuit, sans envoi](https://md.aixuno.com/fr/tools/excel-to-markdown.html)
+- [Convertir Markdown en HTML — gratuit, sans envoi](https://md.aixuno.com/fr/tools/markdown-to-html.html)
+- [Convertir Markdown en PDF — gratuit, sans envoi](https://md.aixuno.com/fr/tools/markdown-to-pdf.html)
+- [Convertir Markdown en Word — gratuit, sans envoi](https://md.aixuno.com/fr/tools/markdown-to-word.html)
+- [Markdown 変換ツール｜Word・PDF・HTML へ無料変換](https://md.aixuno.com/ja/)
+- [Excel を Markdown に変換｜無料・アップロード不要](https://md.aixuno.com/ja/tools/excel-to-markdown.html)
+- [Markdown を HTML に変換｜無料・アップロード不要](https://md.aixuno.com/ja/tools/markdown-to-html.html)
+- [Markdown を PDF に変換｜無料・アップロード不要](https://md.aixuno.com/ja/tools/markdown-to-pdf.html)
+- [Markdown を Word に変換｜無料・アップロード不要](https://md.aixuno.com/ja/tools/markdown-to-word.html)
+- [Convert an AI Response to PDF | Free Browser Tool | Aixuno](https://md.aixuno.com/guides/ai-response-to-pdf.html)
+- [How to Export ChatGPT Answers to Word | Aixuno](https://md.aixuno.com/guides/chatgpt-to-word.html)
+- [Copy an AI Answer to Word Without Losing Formatting | Aixuno](https://md.aixuno.com/guides/copy-ai-answer-to-word.html)
+- [How to Convert DeepSeek Answers to Word | Aixuno](https://md.aixuno.com/guides/deepseek-to-word.html)
+- [How to Convert Excel or CSV to a Markdown Table | Aixuno](https://md.aixuno.com/guides/excel-to-markdown-guide.html)
+- [How to Export an AI Answer: Word, PDF, or Markdown | Aixuno](https://md.aixuno.com/guides/how-to-export-ai-answer.html)
+- [AI Content and Markdown Conversion Guides | Aixuno](https://md.aixuno.com/guides/)
+- [How to Convert a Markdown Table to Excel | Aixuno](https://md.aixuno.com/guides/markdown-table-to-excel.html)
+- [How to Convert Markdown to Clean HTML | Aixuno](https://md.aixuno.com/guides/markdown-to-html-guide.html)
+- [AI 内容怎么排版到公众号？Markdown 转公众号教程｜Markdown 万能转换器](https://md.aixuno.com/zh/guides/ai-content-to-wechat.html)
+- [AI回答转PDF：免费在线转换方法 | Aixuno](https://md.aixuno.com/zh/guides/ai-response-to-pdf.html)
+- [ChatGPT回答怎么导出Word？免费教程｜Aixuno](https://md.aixuno.com/zh/guides/chatgpt-to-word.html)
+- [复制AI回答到Word格式不乱 | Aixuno](https://md.aixuno.com/zh/guides/copy-ai-answer-to-word.html)
+- [DeepSeek怎么转Word？免费导出教程｜Aixuno](https://md.aixuno.com/zh/guides/deepseek-to-word.html)
+- [Excel 表格怎么转 Markdown？CSV 转 MD 表格完整教程 | Aixuno](https://md.aixuno.com/zh/guides/excel-to-markdown-guide.html)
+- [如何保存AI回答为Word、PDF或Markdown？｜Aixuno](https://md.aixuno.com/zh/guides/how-to-export-ai-answer.html)
+- [AI内容与Markdown转换教程 | Aixuno](https://md.aixuno.com/zh/guides/)
+- [Markdown表格转Excel的方法与注意事项 | Aixuno](https://md.aixuno.com/zh/guides/markdown-table-to-excel.html)
+- [Markdown转HTML完整方法 | Aixuno](https://md.aixuno.com/zh/guides/markdown-to-html-guide.html)
+- [MD 文件怎么转 Word？Markdown 文件转换教程｜Markdown 万能转换器](https://md.aixuno.com/zh/guides/md-file-to-word.html)
+- [Help and Quick Reference — Every Aixuno Tool](https://md.aixuno.com/help.html)
+- [帮助与速查｜各工具输入、输出与故障排查](https://md.aixuno.com/zh/help.html)
+- [About Aixuno — Local-First Document Conversion](https://md.aixuno.com/about.html)
+- [baidu_verify_codeva-vi7uthga3h.html](https://md.aixuno.com/baidu_verify_codeva-vi7uthga3h.html)
+- [Aixuno Changelog — New Tools and Fixes](https://md.aixuno.com/changelog.html)
+- [Contact Aixuno — Feedback and Bug Reports](https://md.aixuno.com/contact.html)
+- [Disclaimer — Aixuno Conversion Limits](https://md.aixuno.com/disclaimer.html)
+- [Privacy — Your Files Stay in Your Browser](https://md.aixuno.com/privacy.html)
+- [Terms of Service — Aixuno](https://md.aixuno.com/terms.html)
+- [关于 Aixuno｜本地优先的文档转换工具](https://md.aixuno.com/zh/about.html)
+- [Aixuno 更新日志｜新工具与修复记录](https://md.aixuno.com/zh/changelog.html)
+- [联系 Aixuno｜反馈与问题报告](https://md.aixuno.com/zh/contact.html)
+- [免责声明｜转换结果的边界与责任](https://md.aixuno.com/zh/disclaimer.html)
+- [Markdown 转 HTML｜免费生成干净网页代码，本地处理](https://md.aixuno.com/zh/tools/markdown-to-html.html)
+- [隐私说明｜内容只在你的浏览器处理](https://md.aixuno.com/zh/privacy.html)
+- [服务条款｜使用范围与责任说明](https://md.aixuno.com/zh/terms.html)
 
 ---
 
 ## Markdown Converter — Word, PDF, HTML, Free & Local
 
-URL: https://aixuno.com/
+URL: https://md.aixuno.com/
 Summary: Free browser tools to turn Markdown and AI answers into Word, PDF, HTML or reusable Markdown. No account, no upload.
 
 Markdown Converter · Aixuno
@@ -129,7 +129,7 @@ No. Conversion runs locally in your browser. Avoid using any online tool for inf
 
 ## Markdown 转换工具｜转 Word、PDF、HTML，本地免费
 
-URL: https://aixuno.com/zh/
+URL: https://md.aixuno.com/zh/
 Summary: Markdown 万能转换器：将 Markdown 或 MD 文件转为 Word、PDF、Excel 和 CSV，也可将办公文件整理为 Markdown。支持 DeepSeek、豆包、通义千问、ChatGPT 等 AI 内容，本地处理无需登录。
 
 Markdown 万能转换器 · Aixuno
@@ -182,7 +182,7 @@ PDF 中的图片会怎样处理？
 
 ## Excel to Markdown Table — XLSX, CSV, DOCX, PDF
 
-URL: https://aixuno.com/tools/excel-to-markdown.html
+URL: https://md.aixuno.com/tools/excel-to-markdown.html
 Summary: Convert DOCX, Excel, CSV, and text-based PDF files into reusable Markdown locally in your browser. Review, copy, or download the result without uploading your file.
 
 Free online tool
@@ -258,7 +258,7 @@ Markdown table to Excel——the reverse direction, useful when the output feeds
 
 ## Markdown to HTML Converter — Clean Semantic HTML
 
-URL: https://aixuno.com/tools/markdown-to-html.html
+URL: https://md.aixuno.com/tools/markdown-to-html.html
 Summary: Convert Markdown or MD files into clean HTML for websites, blogs, email, and CMS platforms. Preview, copy, or download HTML locally with no account required.
 
 Free online tool
@@ -334,7 +334,7 @@ Choosing an export format——when HTML beats Word or PDF
 
 ## Markdown to PDF Converter — Free, No Upload
 
-URL: https://aixuno.com/tools/markdown-to-pdf.html
+URL: https://md.aixuno.com/tools/markdown-to-pdf.html
 Summary: Turn Markdown or an MD file into a clean, shareable PDF in your browser. Preview before download; no account, no upload.
 
 Free online tool
@@ -410,7 +410,7 @@ Exporting a ChatGPT answer to Word——when the document still needs editing
 
 ## Markdown to Word — Convert MD to DOCX Free
 
-URL: https://aixuno.com/tools/markdown-to-word.html
+URL: https://md.aixuno.com/tools/markdown-to-word.html
 Summary: Turn Markdown from ChatGPT, Claude, Gemini or Copilot into an editable Word file in your browser. Free, no account.
 
 Free online tool
@@ -486,7 +486,7 @@ Copying from AI chats into Word——why pasted headings sometimes disappear
 
 ## Excel / CSV 转 Markdown 表格｜本地转换
 
-URL: https://aixuno.com/zh/tools/excel-to-markdown.html
+URL: https://md.aixuno.com/zh/tools/excel-to-markdown.html
 Summary: 免费 Excel、CSV 转 Markdown 在线工具。上传 XLSX、XLS 或 CSV，在浏览器本地选择工作表、预览并复制或下载 Markdown 表格，适合知识库和 AI 内容整理。
 
 办公文件转 Markdown
@@ -574,7 +574,7 @@ Markdown 表格转 Excel——反方向操作，适合把结果并进报表
 
 ## Markdown 表格转 Excel｜一键导出 xlsx
 
-URL: https://aixuno.com/zh/tools/markdown-table-to-excel.html
+URL: https://md.aixuno.com/zh/tools/markdown-table-to-excel.html
 Summary: 免费 Markdown 表格转 Excel 和 CSV 工具。粘贴 ChatGPT、DeepSeek 等 AI 生成的一个或多个 Markdown 表格，在浏览器本地预览、复制并导出 XLSX 或 CSV。
 
 免费在线表格工具
@@ -661,7 +661,7 @@ Markdown 表格转 Excel——对齐符、空单元格和合并表头的处理�
 
 ## Markdown 转 PDF｜免费在线，不上传文件
 
-URL: https://aixuno.com/zh/tools/markdown-to-pdf.html
+URL: https://md.aixuno.com/zh/tools/markdown-to-pdf.html
 Summary: 免费 Markdown 转 PDF 在线工具。粘贴 DeepSeek、ChatGPT 等 AI 生成内容，或上传 MD 文件，在浏览器本地预览并导出 PDF；无需登录，内容不上传。
 
 免费在线工具
@@ -748,7 +748,7 @@ A4 分页固定，几个月后打开排版仍然一致。
 
 ## Markdown 转 HTML｜免费生成干净网页代码，本地处理
 
-URL: https://aixuno.com/zh/tools/markdown-to-html.html
+URL: https://md.aixuno.com/zh/tools/markdown-to-html.html
 Summary: 免费 Markdown 转 HTML 在线工具。粘贴 DeepSeek、ChatGPT 等 AI 生成内容或上传 MD 文件，在浏览器本地转成干净的 HTML，可复制代码或下载网页文件；无需登录，内容不上传。
 
 首页/Markdown 转 HTML
@@ -768,7 +768,7 @@ Markdown 转 HTML 在线工具
 
 ## Markdown 转 Word｜免费生成 docx，本地处理
 
-URL: https://aixuno.com/zh/tools/markdown-to-word.html
+URL: https://md.aixuno.com/zh/tools/markdown-to-word.html
 Summary: 免费 Markdown 转 Word 在线工具。粘贴 DeepSeek、ChatGPT 等 AI 生成内容，或上传 MD 文件，在浏览器本地预览并导出可编辑 DOCX；无需登录，内容不上传。
 
 免费在线工具
@@ -871,7 +871,7 @@ LaTeX 以纯文本保留，需要可编辑公式时要重新输入。
 
 ## Markdown 转公众号排版｜三种主题一键复制
 
-URL: https://aixuno.com/zh/tools/wechat-format.html
+URL: https://md.aixuno.com/zh/tools/wechat-format.html
 Summary: 免费 Markdown 转公众号排版工具。将 DeepSeek、豆包、ChatGPT 等 AI 内容在浏览器本地整理为可复制到微信公众号编辑器的富文本。
 
 内容发布工具
@@ -960,7 +960,7 @@ Markdown 转 HTML——需要放到自己的网站时用
 
 ## Markdown Konverter — Word, PDF, HTML, kostenlos
 
-URL: https://aixuno.com/de/
+URL: https://md.aixuno.com/de/
 Summary: Markdown und KI-Inhalte in Word, PDF, HTML oder Markdown umwandeln. Inhalte aus ChatGPT, Claude, Gemini und Copilot lokal verarbeiten.
 
 Markdown-Konverter · Aixuno
@@ -1026,7 +1026,7 @@ Nein. Die Konvertierung erfolgt lokal in deinem Browser.
 
 ## Excel zu Markdown umwandeln — kostenlos, ohne Upload
 
-URL: https://aixuno.com/de/tools/excel-to-markdown.html
+URL: https://md.aixuno.com/de/tools/excel-to-markdown.html
 Summary: DOCX-, Excel-, CSV- und Text-PDF-Dateien im Browser in Markdown umwandeln. Ergebnis prüfen, kopieren oder herunterladen, ohne Upload.
 
 Kostenloses Online-Werkzeug
@@ -1086,7 +1086,7 @@ Ohne Textebene ist zuerst eine Texterkennung (OCR) nötig.
 
 ## Markdown zu HTML umwandeln — sauberes HTML, kostenlos
 
-URL: https://aixuno.com/de/tools/markdown-to-html.html
+URL: https://md.aixuno.com/de/tools/markdown-to-html.html
 Summary: Markdown oder MD-Dateien in sauberes HTML für Websites, Blogs, E-Mails und CMS umwandeln. HTML lokal prüfen, kopieren oder herunterladen – ohne Anmeldung.
 
 Kostenloses Online-Werkzeug
@@ -1149,7 +1149,7 @@ Beim Einbetten als Teilseite müssen doctype und body eventuell entfernt werden.
 
 ## Markdown zu PDF umwandeln — kostenlos, ohne Upload
 
-URL: https://aixuno.com/de/tools/markdown-to-pdf.html
+URL: https://md.aixuno.com/de/tools/markdown-to-pdf.html
 Summary: KI-generiertes Markdown oder MD-Dateien im Browser in eine teilbare PDF umwandeln. Vorschau und Download lokal, ohne Anmeldung.
 
 Kostenloses Online-Werkzeug
@@ -1209,7 +1209,7 @@ Es stehen rund 186 mm Textbreite zur Verfügung; Tabellen mit vielen Spalten wer
 
 ## Markdown zu Word umwandeln — DOCX kostenlos erstellen
 
-URL: https://aixuno.com/de/tools/markdown-to-word.html
+URL: https://md.aixuno.com/de/tools/markdown-to-word.html
 Summary: Markdown oder MD-Dateien aus ChatGPT, Claude, Gemini oder Copilot in ein bearbeitbares Word-Dokument umwandeln – lokal, ohne Konto.
 
 Kostenloses Online-Werkzeug
@@ -1269,7 +1269,7 @@ Das Anwenden eigener Formatvorlagen ist ein manueller Schritt nach dem Download.
 
 ## Conversor Markdown — Word, PDF, HTML, gratis
 
-URL: https://aixuno.com/es/
+URL: https://md.aixuno.com/es/
 Summary: Convierte Markdown y contenido de IA a Word, PDF, HTML o Markdown. Procesa contenido de ChatGPT, Claude, Gemini y Copilot localmente.
 
 Conversor Markdown · Aixuno
@@ -1335,7 +1335,7 @@ No. La conversión se ejecuta localmente en tu navegador.
 
 ## Convertir Excel a Markdown — gratis, sin subir archivos
 
-URL: https://aixuno.com/es/tools/excel-to-markdown.html
+URL: https://md.aixuno.com/es/tools/excel-to-markdown.html
 Summary: Convierte DOCX, Excel, CSV y PDF con texto en Markdown reutilizable en tu navegador. Revisa, copia o descarga sin subir el archivo.
 
 Herramienta en línea gratuita
@@ -1395,7 +1395,7 @@ Sin capa de texto hace falta OCR antes de convertir.
 
 ## Convertir Markdown a HTML — gratis, sin subir archivos
 
-URL: https://aixuno.com/es/tools/markdown-to-html.html
+URL: https://md.aixuno.com/es/tools/markdown-to-html.html
 Summary: Convierte Markdown o archivos MD en HTML limpio para sitios web, blogs, correo y CMS. Previsualiza, copia o descarga el HTML localmente y sin registro.
 
 Herramienta en línea gratuita
@@ -1455,7 +1455,7 @@ Al incrustar como parcial puede que debas quitar el doctype y el body.
 
 ## Convertir Markdown a PDF — gratis, sin subir archivos
 
-URL: https://aixuno.com/es/tools/markdown-to-pdf.html
+URL: https://md.aixuno.com/es/tools/markdown-to-pdf.html
 Summary: Convierte Markdown o archivos MD de IA en un PDF limpio y compartible. Vista previa y descarga local, sin registro ni subida.
 
 Herramienta en línea gratuita
@@ -1503,7 +1503,7 @@ Hay unos 186 mm de ancho de texto; las tablas con muchas columnas se comprimen.
 
 ## Convertir Markdown a Word — gratis, sin subir archivos
 
-URL: https://aixuno.com/es/tools/markdown-to-word.html
+URL: https://md.aixuno.com/es/tools/markdown-to-word.html
 Summary: Convierte Markdown o archivos MD de ChatGPT, Claude, Gemini o Copilot en un documento Word editable. La conversión se realiza localmente y sin necesidad de cuenta.
 
 Herramienta en línea gratuita
@@ -1551,7 +1551,7 @@ Aplicar tus estilos es un paso manual después de la descarga.
 
 ## Convertisseur Markdown — Word, PDF, HTML, gratuit
 
-URL: https://aixuno.com/fr/
+URL: https://md.aixuno.com/fr/
 Summary: Convertissez Markdown et le contenu IA en Word, PDF, HTML ou Markdown. Traitez le contenu de ChatGPT, Claude, Gemini et Copilot localement.
 
 Convertisseur Markdown · Aixuno
@@ -1617,7 +1617,7 @@ Non. La conversion est exécutée localement dans votre navigateur.
 
 ## Convertir Excel en Markdown — gratuit, sans envoi
 
-URL: https://aixuno.com/fr/tools/excel-to-markdown.html
+URL: https://md.aixuno.com/fr/tools/excel-to-markdown.html
 Summary: Convertissez DOCX, Excel, CSV et PDF texte en Markdown réutilisable dans votre navigateur. Vérifiez, copiez ou téléchargez sans envoi.
 
 Outil en ligne gratuit
@@ -1665,7 +1665,7 @@ Sans couche texte, une OCR est nécessaire avant la conversion.
 
 ## Convertir Markdown en HTML — gratuit, sans envoi
 
-URL: https://aixuno.com/fr/tools/markdown-to-html.html
+URL: https://md.aixuno.com/fr/tools/markdown-to-html.html
 Summary: Convertissez du Markdown ou un fichier MD en HTML propre pour sites, blogs, e-mails et CMS. Aperçu et téléchargement local, sans compte.
 
 Outil en ligne gratuit
@@ -1713,7 +1713,7 @@ Pour une intégration partielle, il faut parfois retirer le doctype et le body.
 
 ## Convertir Markdown en PDF — gratuit, sans envoi
 
-URL: https://aixuno.com/fr/tools/markdown-to-pdf.html
+URL: https://md.aixuno.com/fr/tools/markdown-to-pdf.html
 Summary: Convertissez du Markdown ou un fichier MD généré par IA en PDF propre et partageable. Aperçu et téléchargement locaux, sans envoi.
 
 Outil en ligne gratuit
@@ -1761,7 +1761,7 @@ Environ 186 mm de largeur de texte sont disponibles ; les tableaux à nombreuses
 
 ## Convertir Markdown en Word — gratuit, sans envoi
 
-URL: https://aixuno.com/fr/tools/markdown-to-word.html
+URL: https://md.aixuno.com/fr/tools/markdown-to-word.html
 Summary: Convertissez le Markdown de ChatGPT, Claude, Gemini ou Copilot en document Word modifiable. Traitement local, sans compte.
 
 Outil en ligne gratuit
@@ -1809,7 +1809,7 @@ Appliquer vos styles reste une étape manuelle après le téléchargement.
 
 ## Markdown 変換ツール｜Word・PDF・HTML へ無料変換
 
-URL: https://aixuno.com/ja/
+URL: https://md.aixuno.com/ja/
 Summary: MarkdownやAI生成コンテンツをWord、PDF、HTML、Markdownに変換。ChatGPT、Claude、Gemini、Copilotの内容をブラウザ内で処理します。
 
 Markdown変換ツール · Aixuno
@@ -1878,7 +1878,7 @@ PDF内の画像はどうなりますか？
 
 ## Excel を Markdown に変換｜無料・アップロード不要
 
-URL: https://aixuno.com/ja/tools/excel-to-markdown.html
+URL: https://md.aixuno.com/ja/tools/excel-to-markdown.html
 Summary: DOCX、Excel、CSV、テキストを選択できるPDFを、ブラウザ内で再利用しやすいMarkdownに変換します。ファイルを送信せず、結果の確認・コピー・ダウンロードができます。
 
 無料オンラインツール
@@ -1938,7 +1938,7 @@ Markdown の表はバージョン管理で行単位の差分が取れます。
 
 ## Markdown を HTML に変換｜無料・アップロード不要
 
-URL: https://aixuno.com/ja/tools/markdown-to-html.html
+URL: https://md.aixuno.com/ja/tools/markdown-to-html.html
 Summary: MarkdownまたはMDファイルを、Webサイト、ブログ、メール、CMS向けのHTMLに変換します。登録不要で、ブラウザ内からプレビュー、コピー、ダウンロードできます。
 
 無料オンラインツール
@@ -1998,7 +1998,7 @@ CSS は含みません。スタイルシートがないと素朴な見た目に�
 
 ## Markdown を PDF に変換｜無料・アップロード不要
 
-URL: https://aixuno.com/ja/tools/markdown-to-pdf.html
+URL: https://md.aixuno.com/ja/tools/markdown-to-pdf.html
 Summary: AIが生成したMarkdownまたはMDファイルを、共有しやすいPDFに変換します。登録やサーバーへのアップロードは不要で、ブラウザ内で確認してダウンロードできます。
 
 無料オンラインツール
@@ -2058,7 +2058,7 @@ A4 のページ割りは固定なので、数か月後も同じ体裁で印刷�
 
 ## Markdown を Word に変換｜無料・アップロード不要
 
-URL: https://aixuno.com/ja/tools/markdown-to-word.html
+URL: https://md.aixuno.com/ja/tools/markdown-to-word.html
 Summary: ChatGPT、Claude、Gemini、CopilotのMarkdownまたはMDファイルを、編集可能なWord文書に変換します。登録不要で、内容はブラウザ内だけで処理されます。
 
 無料オンラインツール
@@ -2118,7 +2118,7 @@ LaTeX はテキストのまま残ります。編集可能な数式にするに�
 
 ## Convert an AI Response to PDF | Free Browser Tool | Aixuno
 
-URL: https://aixuno.com/guides/ai-response-to-pdf.html
+URL: https://md.aixuno.com/guides/ai-response-to-pdf.html
 Summary: Convert a ChatGPT, Claude, Gemini or Copilot response to a clean PDF locally in your browser.
 
 AI to PDF
@@ -2196,7 +2196,7 @@ Convert AI response to PDF
 
 ## How to Export ChatGPT Answers to Word | Aixuno
 
-URL: https://aixuno.com/guides/chatgpt-to-word.html
+URL: https://md.aixuno.com/guides/chatgpt-to-word.html
 Summary: A simple guide to export ChatGPT answers as editable Word documents in your browser.
 
 ChatGPT guide
@@ -2275,7 +2275,7 @@ Open Markdown to Word
 
 ## Copy an AI Answer to Word Without Losing Formatting | Aixuno
 
-URL: https://aixuno.com/guides/copy-ai-answer-to-word.html
+URL: https://md.aixuno.com/guides/copy-ai-answer-to-word.html
 Summary: Copy a ChatGPT, Claude or Gemini answer to Word without losing headings, lists, tables or code formatting.
 
 AI to Word
@@ -2356,7 +2356,7 @@ Convert AI answer to Word
 
 ## How to Convert DeepSeek Answers to Word | Aixuno
 
-URL: https://aixuno.com/guides/deepseek-to-word.html
+URL: https://md.aixuno.com/guides/deepseek-to-word.html
 Summary: Learn how to turn a DeepSeek answer into an editable Word document with a free browser-based tool.
 
 DeepSeek guide
@@ -2437,7 +2437,7 @@ Open Markdown to Word
 
 ## How to Convert Excel or CSV to a Markdown Table | Aixuno
 
-URL: https://aixuno.com/guides/excel-to-markdown-guide.html
+URL: https://md.aixuno.com/guides/excel-to-markdown-guide.html
 Summary: Learn how to convert Excel and CSV tables to Markdown locally, prepare headers, handle special characters, and reuse tables in documentation and AI workflows.
 
 Table conversion guide
@@ -2522,7 +2522,7 @@ Convert Excel or CSV
 
 ## How to Export an AI Answer: Word, PDF, or Markdown | Aixuno
 
-URL: https://aixuno.com/guides/how-to-export-ai-answer.html
+URL: https://md.aixuno.com/guides/how-to-export-ai-answer.html
 Summary: Choose the right format for exporting an AI answer: Word for editing, PDF for sharing, and Markdown for a knowledge base.
 
 AI workflow guide
@@ -2607,7 +2607,7 @@ Choose a conversion tool
 
 ## AI Content and Markdown Conversion Guides | Aixuno
 
-URL: https://aixuno.com/guides/
+URL: https://md.aixuno.com/guides/
 Summary: Practical guides for converting ChatGPT, Claude, Gemini, Markdown, Word, PDF, Excel and HTML content with free browser-based tools.
 
 Aixuno learning center
@@ -2644,7 +2644,7 @@ The guides cover exporting AI answers to Word, PDF and HTML, moving spreadsheets
 
 ## How to Convert a Markdown Table to Excel | Aixuno
 
-URL: https://aixuno.com/guides/markdown-table-to-excel.html
+URL: https://md.aixuno.com/guides/markdown-table-to-excel.html
 Summary: Move a Markdown table from ChatGPT or a Markdown file into Excel with clean rows and columns.
 
 Markdown tables
@@ -2719,7 +2719,7 @@ Open Excel to Markdown
 
 ## How to Convert Markdown to Clean HTML | Aixuno
 
-URL: https://aixuno.com/guides/markdown-to-html-guide.html
+URL: https://md.aixuno.com/guides/markdown-to-html-guide.html
 Summary: Convert Markdown to clean HTML for a blog, CMS, email draft or static website while reviewing links, code and tables.
 
 Markdown to HTML
@@ -2792,7 +2792,7 @@ Convert Markdown to HTML
 
 ## AI 内容怎么排版到公众号？Markdown 转公众号教程｜Markdown 万能转换器
 
-URL: https://aixuno.com/zh/guides/ai-content-to-wechat.html
+URL: https://md.aixuno.com/zh/guides/ai-content-to-wechat.html
 Summary: 如何将 DeepSeek、豆包、ChatGPT 等 AI 内容整理为微信公众号排版？复制 Markdown 内容后可生成可粘贴的富文本。
 
 公众号排版教程
@@ -2860,7 +2860,7 @@ Markdown 转 PDF——需要离线存档时用。
 
 ## AI回答转PDF：免费在线转换方法 | Aixuno
 
-URL: https://aixuno.com/zh/guides/ai-response-to-pdf.html
+URL: https://md.aixuno.com/zh/guides/ai-response-to-pdf.html
 Summary: 免费把ChatGPT、DeepSeek等AI回答转为PDF，适合分享、打印和归档，在浏览器本地完成转换。
 
 AI回答转PDF
@@ -2930,7 +2930,7 @@ Markdown 转 HTML——内容要变成网页时用。
 
 ## ChatGPT回答怎么导出Word？免费教程｜Aixuno
 
-URL: https://aixuno.com/zh/guides/chatgpt-to-word.html
+URL: https://md.aixuno.com/zh/guides/chatgpt-to-word.html
 Summary: 将 ChatGPT 回答转换为 Word 文档的免费教程。保留标题、列表、表格与引用，浏览器本地处理。
 
 ChatGPT 使用教程
@@ -2999,7 +2999,7 @@ Markdown 转 HTML——内容要放到网页上时用。
 
 ## 复制AI回答到Word格式不乱 | Aixuno
 
-URL: https://aixuno.com/zh/guides/copy-ai-answer-to-word.html
+URL: https://md.aixuno.com/zh/guides/copy-ai-answer-to-word.html
 Summary: 把ChatGPT、DeepSeek、豆包等AI回答复制到Word，保留标题、列表、表格和代码格式。
 
 AI回答转Word
@@ -3072,7 +3072,7 @@ Markdown 转 PDF——对方只需要看、不需要改时用。
 
 ## DeepSeek怎么转Word？免费导出教程｜Aixuno
 
-URL: https://aixuno.com/zh/guides/deepseek-to-word.html
+URL: https://md.aixuno.com/zh/guides/deepseek-to-word.html
 Summary: 了解如何将 DeepSeek 生成的 Markdown 内容免费转换为 Word 文档。无需登录，内容在浏览器本地处理。
 
 DeepSeek 使用教程
@@ -3147,7 +3147,7 @@ Markdown 转 PDF——需要一份定稿版本时用。
 
 ## Excel 表格怎么转 Markdown？CSV 转 MD 表格完整教程 | Aixuno
 
-URL: https://aixuno.com/zh/guides/excel-to-markdown-guide.html
+URL: https://md.aixuno.com/zh/guides/excel-to-markdown-guide.html
 Summary: Excel 和 CSV 表格转 Markdown 教程：本地转换、表头整理、特殊字符处理及在 Notion、Obsidian 和 AI 提示词中的使用方法。
 
 表格转换教程
@@ -3224,7 +3224,7 @@ Markdown 转 Word——表格要放进正式文档时用。
 
 ## 如何保存AI回答为Word、PDF或Markdown？｜Aixuno
 
-URL: https://aixuno.com/zh/guides/how-to-export-ai-answer.html
+URL: https://md.aixuno.com/zh/guides/how-to-export-ai-answer.html
 Summary: 如何保存 AI 回答？了解将 DeepSeek、ChatGPT 等 AI 内容转换为 Word、PDF、Markdown 的实用方法。
 
 AI 内容整理指南
@@ -3296,7 +3296,7 @@ Markdown 转 HTML
 
 ## AI内容与Markdown转换教程 | Aixuno
 
-URL: https://aixuno.com/zh/guides/
+URL: https://md.aixuno.com/zh/guides/
 Summary: Aixuno AI内容与Markdown转换教程：ChatGPT、DeepSeek回答转Word、PDF，Markdown表格转Excel及Markdown转HTML。
 
 Aixuno 教程中心
@@ -3333,7 +3333,7 @@ Excel转Markdown
 
 ## Markdown表格转Excel的方法与注意事项 | Aixuno
 
-URL: https://aixuno.com/zh/guides/markdown-table-to-excel.html
+URL: https://md.aixuno.com/zh/guides/markdown-table-to-excel.html
 Summary: 将ChatGPT、DeepSeek生成的Markdown表格整理到Excel，避免竖线、换行和前导零造成错列。
 
 Markdown表格
@@ -3400,7 +3400,7 @@ Markdown 转 PDF——只需要看、不需要计算时用。
 
 ## Markdown转HTML完整方法 | Aixuno
 
-URL: https://aixuno.com/zh/guides/markdown-to-html-guide.html
+URL: https://md.aixuno.com/zh/guides/markdown-to-html-guide.html
 Summary: 将Markdown转换为干净HTML，用于博客、CMS、邮件编辑器和静态网站，支持预览标题、链接、表格与代码。
 
 Markdown转HTML
@@ -3465,7 +3465,7 @@ Markdown 转 Word——受众期待收到文档时用。
 
 ## MD 文件怎么转 Word？Markdown 文件转换教程｜Markdown 万能转换器
 
-URL: https://aixuno.com/zh/guides/md-file-to-word.html
+URL: https://md.aixuno.com/zh/guides/md-file-to-word.html
 Summary: MD 文件怎么转 Word？了解如何上传 .md 或 .markdown 文件，在浏览器本地转换为可编辑 Word 文档。
 
 MD 文件教程
@@ -3534,7 +3534,7 @@ Markdown 转 PDF——需要发出去但不许别人改时用。
 
 ## Help and Quick Reference — Every Aixuno Tool
 
-URL: https://aixuno.com/help.html
+URL: https://md.aixuno.com/help.html
 Summary: What each Aixuno tool takes and produces, common questions, and a symptom-to-fix table for when the output does not look right.
 
 Help
@@ -3627,7 +3627,7 @@ Send the tool name, browser, the steps you took and what you expected instead. T
 
 ## 帮助与速查｜各工具输入、输出与故障排查
 
-URL: https://aixuno.com/zh/help.html
+URL: https://md.aixuno.com/zh/help.html
 Summary: Aixuno 各工具的输入、产出与典型用途速查，常见问题解答，以及结果不对时的排查对照表。
 
 帮助
@@ -3720,7 +3720,7 @@ Markdown 表格转 Excel | Markdown 竖线表格 | .xlsx，每表一个工作表
 
 ## About Aixuno — Local-First Document Conversion
 
-URL: https://aixuno.com/about.html
+URL: https://md.aixuno.com/about.html
 Summary: About Aixuno, a local-first AI content conversion tool platform.
 
 About
@@ -3755,7 +3755,7 @@ Where a guide compares routes, it names the alternative honestly — including c
 
 ## baidu_verify_codeva-vi7uthga3h.html
 
-URL: https://aixuno.com/baidu_verify_codeva-vi7uthga3h.html
+URL: https://md.aixuno.com/baidu_verify_codeva-vi7uthga3h.html
 
 
 
@@ -3763,7 +3763,7 @@ URL: https://aixuno.com/baidu_verify_codeva-vi7uthga3h.html
 
 ## Aixuno Changelog — New Tools and Fixes
 
-URL: https://aixuno.com/changelog.html
+URL: https://md.aixuno.com/changelog.html
 Summary: Aixuno changelog: new Markdown conversion tools, language releases, and local-processing improvements, listed newest first.
 
 Product updates
@@ -3797,7 +3797,7 @@ A record of material changes to product capabilities, privacy practices, languag
 
 ## Contact Aixuno — Feedback and Bug Reports
 
-URL: https://aixuno.com/contact.html
+URL: https://md.aixuno.com/contact.html
 Summary: Contact Aixuno with product feedback, bug reports, privacy requests, or copyright notices.
 
 Contact
@@ -3845,7 +3845,7 @@ A report that cannot be reproduced in a current browser may be closed without a 
 
 ## Disclaimer — Aixuno Conversion Limits
 
-URL: https://aixuno.com/disclaimer.html
+URL: https://md.aixuno.com/disclaimer.html
 Summary: Aixuno disclaimer covering conversion output, third-party resources, and professional-use limitations.
 
 Disclaimer
@@ -3875,7 +3875,7 @@ The tools preserve structure — headings, lists, tables, quotes and code blocks
 
 ## Privacy — Your Files Stay in Your Browser
 
-URL: https://aixuno.com/privacy.html
+URL: https://md.aixuno.com/privacy.html
 Summary: Aixuno privacy information: core conversions are processed locally in your browser.
 
 Privacy
@@ -3905,7 +3905,7 @@ Generated files are written to your device by the browser's own download mechani
 
 ## Terms of Service — Aixuno
 
-URL: https://aixuno.com/terms.html
+URL: https://md.aixuno.com/terms.html
 Summary: Aixuno terms of service covering permitted use, user responsibilities, intellectual property, and service changes.
 
 Terms of Service
@@ -3943,7 +3943,7 @@ That the tools will stay available without interruption while the project is mai
 
 ## 关于 Aixuno｜本地优先的文档转换工具
 
-URL: https://aixuno.com/zh/about.html
+URL: https://md.aixuno.com/zh/about.html
 Summary: 了解 Aixuno：一个以本地处理为原则的 AI 内容转换工具平台。
 
 关于我们
@@ -3978,7 +3978,7 @@ AI 可以生成大量内容，但内容常常停留在聊天窗口。我们希�
 
 ## Aixuno 更新日志｜新工具与修复记录
 
-URL: https://aixuno.com/zh/changelog.html
+URL: https://md.aixuno.com/zh/changelog.html
 Summary: Aixuno 更新日志：新增 Markdown 转换工具、多语言版本与本地处理能力改进，按时间倒序排列。
 
 产品更新
@@ -4012,7 +4012,7 @@ Summary: Aixuno 更新日志：新增 Markdown 转换工具、多语言版本与
 
 ## 联系 Aixuno｜反馈与问题报告
 
-URL: https://aixuno.com/zh/contact.html
+URL: https://md.aixuno.com/zh/contact.html
 Summary: 联系 Aixuno：提交功能建议、问题反馈或版权与隐私请求。
 
 联系我们
@@ -4052,7 +4052,7 @@ Aixuno 目前是持续维护中的独立项目，我们会尽力查看反馈，�
 
 ## 免责声明｜转换结果的边界与责任
 
-URL: https://aixuno.com/zh/disclaimer.html
+URL: https://md.aixuno.com/zh/disclaimer.html
 Summary: Aixuno 免责声明：转换结果、第三方资源及专业用途限制说明。
 
 免责声明
@@ -4071,7 +4071,7 @@ Aixuno 不审查你在本地浏览器中处理的内容。你应自行确认内�
 
 ## 隐私说明｜内容只在你的浏览器处理
 
-URL: https://aixuno.com/zh/privacy.html
+URL: https://md.aixuno.com/zh/privacy.html
 Summary: Aixuno 隐私说明：核心内容转换在浏览器本地完成。
 
 隐私说明
@@ -4092,7 +4092,7 @@ Aixuno 的核心转换功能设计为浏览器本地处理。我们不设置账�
 
 ## 服务条款｜使用范围与责任说明
 
-URL: https://aixuno.com/zh/terms.html
+URL: https://md.aixuno.com/zh/terms.html
 Summary: Aixuno 服务条款：使用范围、用户责任、知识产权与服务变更说明。
 
 服务条款
