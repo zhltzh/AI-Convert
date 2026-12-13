@@ -1,9 +1,9 @@
-import { readFile } from "node:fs/promises";
+﻿import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 
 const siteUrl = "https://aixuno.com";
-const indexNowKey = "2a5be19742cc4fcda58c03d2caa80b7c";
+const indexNowKey = "3b1cead5e362008c647f35b212814f68";
 const scriptDirectory = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.resolve(scriptDirectory, "..");
 const sitemap = await readFile(path.join(projectRoot, "sitemap.xml"), "utf8");
