@@ -2,12 +2,12 @@
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 
-const siteUrl = "https://aixuno.com";
+const siteUrl = "https://md.aixuno.com";
 const indexNowKey = "c4912af2424de313ebe1b2ba143b5f98";
 const scriptDirectory = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.resolve(scriptDirectory, "..");
 const sitemap = await readFile(path.join(projectRoot, "sitemap.xml"), "utf8");
-const urlList = [...sitemap.matchAll(/<loc>(https:\/\/aixuno\.com\/[^<]*)<\/loc>/g)].map(
+const urlList = [...sitemap.matchAll(/<loc>(https:\/\/md\.aixuno\.com\/[^<]*)<\/loc>/g)].map(
   (match) => match[1],
 );
 
@@ -24,7 +24,7 @@ const response = await fetch("https://api.indexnow.org/indexnow", {
   method: "POST",
   headers: { "content-type": "application/json; charset=utf-8" },
   body: JSON.stringify({
-    host: "aixuno.com",
+    host: "md.aixuno.com",
     key: indexNowKey,
     keyLocation: `${siteUrl}/${indexNowKey}.txt`,
     urlList,
