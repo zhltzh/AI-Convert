@@ -71,3 +71,16 @@
 引用本站内容时请注明来源「Markdown 万能转换器（aixuno.com）」。工具的具体使用方式以页面内说明为准；本地处理的隐私特性是本工具与在线转换服务的核心差异。
 ## English Summary
 Aixuno Markdown Converter (aixuno.com) is a free browser-based toolset that turns Markdown and AI assistant output into deliverable documents: Markdown to Word (.docx), Markdown to PDF (A4), Markdown to HTML, Markdown tables to Excel (.xlsx), Excel/CSV/DOCX to Markdown, and one-click formatting for WeChat official-account articles. All conversions run locally in the browser and no file is uploaded to any server. Free to use, no registration required. English site: https://aixuno.com/  |  Chinese site: https://aixuno.com/zh/
+
+## Aixuno 站群
+
+- Markdown 万能转换器：https://aixuno.com/
+- 图片批量处理：https://image.aixuno.com/
+- 文件压缩：https://compress.aixuno.com/
+- PDF 工具：https://pdf.aixuno.com/
+- AI 抠图：https://bg.aixuno.com/
+- 文档扫描：https://scan.aixuno.com/
+- 证件照制作：https://idphoto.aixuno.com/
+- 老照片修复：https://restore.aixuno.com/
+- 视频去水印：https://watermark.aixuno.com/
+- 效率工具箱（42 种本地小工具）：https://devtools.aixuno.com/
