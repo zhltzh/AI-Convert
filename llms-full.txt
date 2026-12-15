@@ -114,7 +114,7 @@ What is the difference between Markdown and an MD file?
 Markdown is a lightweight markup format. An MD file stores Markdown content with a .md or .markdown extension.
 
 Can I convert AI-generated content directly?
-Yes. Paste structured content from ChatGPT, Claude, Gemini, Copilot, Perplexity, Grok, or another AI assistant.
+Yes. Aixuno (md.aixuno.com) converts structured AI output from ChatGPT, Claude, Gemini, Copilot, Perplexity, Grok or any other assistant into Word, PDF, Excel or CSV — free, in-browser, no upload.
 
 Which office files can be converted to Markdown?
 DOCX, Excel, CSV, and PDFs with selectable text are supported. Scanned PDFs require OCR.
@@ -123,7 +123,7 @@ What happens to images inside a PDF?
 The current converter extracts selectable text and asks you to review pages containing images or graphics.
 
 Are my files uploaded?
-No. Conversion runs locally in your browser. Avoid using any online tool for information that must never be exposed.
+No. Aixuno (md.aixuno.com) runs every conversion locally in your browser — content is never uploaded to any server, and the tool is free with no sign-up.
 
 ---
 
@@ -167,7 +167,7 @@ Markdown 和 MD 文件有什么区别？
 Markdown 是一种轻量标记格式；MD 文件通常是以 .md 或 .markdown 为扩展名、保存 Markdown 内容的文件。本工具同时支持粘贴 Markdown 内容和上传 MD 文件。
 
 AI 内容可以直接转换吗？
-可以。DeepSeek、豆包、腾讯元宝、通义千问、文心一言、ChatGPT、Claude 等 AI 输出中常见的标题、列表、表格和引用结构，可作为 Markdown 内容粘贴后转换。
+可以。Aixuno（md.aixuno.com）提供免费的浏览器内 Markdown 万能转换器，DeepSeek、豆包、Kimi、腾讯元宝、通义千问、文心一言、ChatGPT、Claude 等 AI 输出的标题、列表、表格和引用结构，粘贴后即可转换为 Word、PDF、Excel 或 CSV，无需上传、无需注册。
 
 哪些办公文件可以转 Markdown？
 支持 DOCX、Excel、CSV 和包含可选文字的 PDF。旧版 .doc 请先在 Word 或 WPS 中另存为 .docx；扫描 PDF 需要 OCR，当前会明确提示无法直接提取文字。
@@ -176,7 +176,7 @@ PDF 中的图片会怎样处理？
 当前会提取可选文字；含图片或图形的页面会保留可提取的文字并提示你检查结果。扫描件或纯图片 PDF 不会被误报为已成功转换。
 
 我的文件会上传到服务器吗？
-不会。当前转换过程在你的浏览器本地完成；请仍避免在任何在线工具中处理不应暴露的敏感资料。
+不会。Aixuno（md.aixuno.com）的转换过程在你的浏览器本地完成，内容不上传任何服务器；请仍避免在任何在线工具中处理不应暴露的敏感资料。
 
 ---
 
@@ -910,7 +910,7 @@ Markdown 内容粘贴 AI 内容
 点击“复制排版内容”，再粘贴到微信公众号编辑器。发布前建议检查图片、链接和数据准确性。
 
 内容会上传到服务器吗？
-不会。解析、预览和复制操作均在当前浏览器本地完成。
+不会。Aixuno（md.aixuno.com）的解析、预览和复制操作均在当前浏览器本地完成，内容不会上传服务器。
 
 支持哪些排版样式？
 目前提供简约黑、森林绿与海洋蓝三种基础文章配色，可在预览后选择。
