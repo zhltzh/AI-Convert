@@ -14,3 +14,10 @@
 .guide-toc a { color: var(--color-muted); text-decoration: none; transition: color 0.2s; }
 .guide-toc a:hover { color: var(--color-ink); text-decoration: underline; }
 @media (max-width: 760px) { .guide-toc { margin: 24px 0 32px; padding: 16px 18px; } .guide-toc li { font-size: 13px; } }
+
+/* 教程列表（zh/guides 索引页） */
+.guide-list { list-style: none; padding: 0; margin: 24px 0; display: grid; gap: 14px; }
+.guide-list li { padding: 14px 18px; border: 1px solid var(--color-border, #e5e7eb); border-radius: 12px; background: var(--color-surface, #fff); transition: border-color .15s, transform .15s; }
+.guide-list li:hover { border-color: var(--color-accent, #2563eb); transform: translateY(-1px); }
+.guide-list a { color: var(--color-ink, #111827); text-decoration: none; font-weight: 600; font-size: 15.5px; }
+.guide-list a:hover { color: var(--color-accent, #2563eb); }

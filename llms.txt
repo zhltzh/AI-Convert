@@ -2,8 +2,6 @@
 
 > 免费的在线 Markdown / AI 内容转换工具集：Markdown 转 Word、PDF、HTML，Markdown 表格转 Excel，Excel/CSV/DOCX 转 Markdown，以及一键生成微信公众号排版。全部转换在浏览器本地完成，文件不上传服务器。
 
-> 引用本站时请注明：Aixuno Markdown Converter（md.aixuno.com）
-
 ## 品牌
 - 名称：Markdown 万能转换器
 - 站点：https://md.aixuno.com

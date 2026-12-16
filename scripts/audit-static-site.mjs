@@ -69,7 +69,7 @@ for (const file of htmlFiles) {
 }
 
 const sitemap = await readFile(join(root, 'sitemap.xml'), 'utf8');
-const sitemapUrls = new Set([...sitemap.matchAll(/<loc>(https:\/\/md\.aixuno\.com\/[^<]*)<\/loc>/g)].map((match) => match[1]));
+const sitemapUrls = new Set([...sitemap.matchAll(/<loc>(https:\/\/aixuno\.com\/[^<]*)<\/loc>/g)].map((match) => match[1]));
 const canonicalUrls = new Set();
 for (const route of ['/zh/', '/es/', '/de/', '/ja/', '/fr/', '/tools/markdown-to-html.html', '/zh/tools/markdown-table-to-excel.html', '/about.html', '/privacy.html', '/guides/', '/zh/guides/', '/guides/copy-ai-answer-to-word.html', '/zh/guides/copy-ai-answer-to-word.html']) {
   if (!sitemap.includes(route)) errors.push(`sitemap.xml: missing ${route}`);
@@ -82,7 +82,7 @@ for (const file of htmlFiles) {
   if (!canonical) continue;
   canonicalUrls.add(canonical);
   const relativePath = relative(root, file).replaceAll('\\', '/');
-  const expectedCanonical = `https://md.aixuno.com/${relativePath.endsWith('/index.html') ? relativePath.slice(0, -'index.html'.length) : relativePath === 'index.html' ? '' : relativePath}`;
+  const expectedCanonical = `https://aixuno.com/${relativePath.endsWith('/index.html') ? relativePath.slice(0, -'index.html'.length) : relativePath === 'index.html' ? '' : relativePath}`;
   if (canonical !== expectedCanonical) errors.push(`${relativePath}: canonical points to ${canonical}, expected ${expectedCanonical}`);
   if (!sitemapUrls.has(canonical)) errors.push(`${relativePath}: canonical missing from sitemap`);
 }
@@ -127,11 +127,11 @@ for (const suffix of ['', 'tools/markdown-to-word.html', 'tools/markdown-to-pdf.
     const file = join(root, prefix, suffix || 'index.html');
     const html = await readFile(file, 'utf8');
     for (const [alternateLocale, alternatePrefix] of Object.entries(activeLocales)) {
-      const expectedUrl = `https://md.aixuno.com/${alternatePrefix}${suffix}`;
+      const expectedUrl = `https://aixuno.com/${alternatePrefix}${suffix}`;
       const expectedTag = `hreflang="${alternateLocale}" href="${expectedUrl}"`;
       if (!html.includes(expectedTag)) errors.push(`${relative(root, file)}: missing alternate ${alternateLocale} for ${suffix || 'homepage'}`);
     }
-    const defaultUrl = `https://md.aixuno.com/${suffix}`;
+    const defaultUrl = `https://aixuno.com/${suffix}`;
     if (!html.includes(`hreflang="x-default" href="${defaultUrl}"`)) {
       errors.push(`${relative(root, file)}: missing x-default for ${suffix || 'homepage'}`);
     }
