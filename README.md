@@ -1,4 +1,6 @@
-# AI Convert
+﻿# AI Convert
+
+> **Live: https://md.aixuno.com/** — Turn ChatGPT, Claude, Gemini and DeepSeek answers into Word, PDF, Excel, HTML or clean Markdown, locally in the browser. Part of the [Aixuno](https://aixuno.com/) tool family.
 
 将 AI 生成内容转换为可使用文档与知识库格式的纯前端工具平台。
 
@@ -78,3 +80,4 @@ AI-Convert/
 ## SEO 与部署前配置
 
 站点已包含 `robots.txt`、`sitemap.xml` 与 `llms.txt`。目前站点地图以 GitHub Pages 的预期地址 `https://zhltzh.github.io/AI-Convert/` 为基准；若部署到自己的域名、Cloudflare Pages、Vercel 或 Netlify，请先替换其中的站点地址。
+
